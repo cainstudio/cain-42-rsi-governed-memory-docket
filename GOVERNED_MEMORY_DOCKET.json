@@ -1,0 +1,30 @@
+{
+  "schema": "cain42.governed_memory_docket.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "records": [
+    {
+      "id": "KSR-28P",
+      "seal": "OMEGA-000001661",
+      "verdict": "PERSISTENT_GOVERNED_MEMORY_RSI_PARTIAL",
+      "summary": "Persistent Ed25519 hash-chained governed memory across 4 missions (76 paired worlds): PERSIST_SG_CAP64 0.3998 vs AMNESIA 0.0634 (+0.3364); H5 verified-vs-trust +0.0445 published as underpowered miss; 89/89 clean-copy verifier; 12/12 tamper rejected."
+    },
+    {
+      "id": "FRD-1",
+      "seal": "OMEGA-000001260",
+      "verdict": "CONSOLIDATION_PLATEAU",
+      "summary": "Signed consolidation of CSP-1/2/3, PPS-1, XLT-1, RSI-KIT-3. Explicitly states the plateau: no capability gain measured since CSP-2; 11/11 verifier; 7/7 tamper."
+    },
+    {
+      "id": "RSI-KIT-3",
+      "seal": "OMEGA-000001256",
+      "verdict": "CLEAN_COPY_4_OF_4",
+      "summary": "Single stdlib command re-verifies CSP-1, CSP-2, CSP-3, PPS-1 from clean copies (19/19 checks; record-level reproduction, 0 external attestations)."
+    },
+    {
+      "id": "SIA-20M",
+      "seal": "SOUNDNESS_CLOSED",
+      "summary": "Mutation audit of Keystone fix-safety gate (keystone/guard.py) discovered & closed a false-safe soundness bug where pathlib write_text/write_bytes/unlink/mkdir bypassed AST file-write detection.",
+      "verdict": "DEFECT_FOUND_AND_CLOSED"
+    }
+  ]
+}
